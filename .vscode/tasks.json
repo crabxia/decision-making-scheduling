@@ -1,0 +1,88 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "build",
+            "type": "shell",
+            "command": "D:\\SoftWares\\msys64\\ucrt64\\bin\\g++.exe",
+            "args": [
+                "-fdiagnostics-color=always",
+                "-g",
+                "-Wall",
+                "-std=c++17",
+                "-I",
+                "${workspaceFolder}\\include",
+                "${workspaceFolder}\\main.cpp",
+                "${workspaceFolder}\\src\\arm_controller.cpp",
+                "${workspaceFolder}\\src\\scheduler.cpp",
+                "${workspaceFolder}\\src\\serial.cpp",
+                "${workspaceFolder}\\src\\input_handler.cpp",
+                "-o",
+                "${workspaceFolder}\\program.exe"
+            ],
+            "options": {
+                "cwd": "${workspaceFolder}"
+            },
+            "problemMatcher": [
+                "$gcc"
+            ],
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "presentation": {
+                "echo": true,
+                "reveal": "always",
+                "focus": false,
+                "panel": "new"
+            }
+        },
+        {
+            "type": "cppbuild",
+            "label": "C/C++: g++.exe 生成活动文件",
+            "command": "D:\\SoftWares\\msys64\\ucrt64\\bin\\g++.exe",
+            "args": [
+                "-fdiagnostics-color=always",
+                "-g",
+                "-Wall",
+                "-std=c++17",
+                "-I",
+                "${workspaceFolder}\\include",
+                "${workspaceFolder}\\main.cpp",
+                "${workspaceFolder}\\src\\arm_controller.cpp",
+                "${workspaceFolder}\\src\\scheduler.cpp",
+                "${workspaceFolder}\\src\\serial.cpp",
+                "${workspaceFolder}\\src\\input_handler.cpp",
+                "-o",
+                "${workspaceFolder}\\program.exe"
+            ],
+            "options": {
+                "cwd": "${workspaceFolder}"
+            },
+            "problemMatcher": [
+                "$gcc"
+            ],
+            "group": "build",
+            "detail": "Build the whole project instead of only the active file."
+        },
+        {
+            "label": "run",
+            "type": "shell",
+            "dependsOn": "build",
+            "command": "${workspaceFolder}\\program.exe",
+            "options": {
+                "cwd": "${workspaceFolder}"
+            },
+            "group": {
+                "kind": "test",
+                "isDefault": true
+            },
+            "presentation": {
+                "echo": true,
+                "reveal": "always",
+                "focus": true,
+                "panel": "new"
+            }
+        }
+    ]
+}

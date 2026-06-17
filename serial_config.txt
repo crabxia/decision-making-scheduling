@@ -1,0 +1,6 @@
+# Serial port configuration for deployment.
+# You can also override these with environment variables:
+# AGV_BUS_PORT, SERIAL_BAUD.
+
+AGV_BUS=COM20
+BAUD=115200
