@@ -1,0 +1,14 @@
+{
+    "stm32-for-vscode.openOCDPath": false,
+    "stm32-for-vscode.makePath": false,
+    "stm32-for-vscode.armToolchainPath": false,
+    "C_Cpp.default.includePath": [
+        "${workspaceFolder}\\include",
+        "${workspaceFolder}\\**"
+    ],
+    "C_Cpp.default.cppStandard": "c++17",
+    "C_Cpp.default.compilerPath": "D:\\SoftWares\\msys64\\ucrt64\\bin\\g++.exe",
+    "code-runner.executorMap": {
+        "cpp": "cd $dir && D:\\SoftWares\\msys64\\ucrt64\\bin\\g++.exe -fdiagnostics-color=always -g -Wall -std=c++17 -I \"${workspaceFolder}\\include\" \"${workspaceFolder}\\main.cpp\" \"${workspaceFolder}\\src\\scheduler.cpp\" \"${workspaceFolder}\\src\\serial.cpp\" \"${workspaceFolder}\\src\\input_handler.cpp\" -o \"${workspaceFolder}\\program.exe\" && \"${workspaceFolder}\\program.exe\""
+    }
+}
